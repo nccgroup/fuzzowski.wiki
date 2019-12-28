@@ -10,16 +10,21 @@ from fuzzowski.fuzzers import IFuzzer
 
 
 class ExampleFuzzer(IFuzzer):
-    name = 'example_fuzzer'  # This is how the fuzzer is named in the Fuzzowski Arguments, with the -f option
+    name = 'example_fuzzer'  # This is how the fuzzer is named in the 
+                             # Fuzzowski Arguments, with the -f option
 
     @staticmethod
     def get_requests() -> List[callable]:
-        """Get possible requests, returns a list of all the callables which connects the paths to the session"""
+        """Get possible requests, returns a list of all the 
+           callables which connects the paths to the session
+        """
         return [ExampleFuzzer.example_request]
 
     @staticmethod
     def define_nodes(*args, **kwargs) -> None:
-        """This method define all the possible requests, it is called when loading a fuzzer"""
+        """This method define all the possible requests, 
+        it is called when loading a fuzzer
+        """
         s_initialize('example_request')
         s_static(b"Hello ")
         s_string(b"World", name='first_string')
