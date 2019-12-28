@@ -1,6 +1,8 @@
 ## Mutants
 This modules are the data generation modules, they contain the primitives and blocks that forms a request.
 
+![image](https://user-images.githubusercontent.com/3475654/71544259-30869a80-297d-11ea-8474-73c0334783a7.png)
+
 ### Primitives
 * **Static** (s_static): Static content (not fuzzable). For when we want to place a set of data without fuzzing it.
 * **String** (s_string): Variable length string
