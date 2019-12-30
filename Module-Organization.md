@@ -1,5 +1,5 @@
 ## Relationship between main Fuzzowski modules
-![Modules relation](https://user-images.githubusercontent.com/3475654/71587110-c147ac80-2b1c-11ea-90a0-0e189504f631.png)
+![Modules relation](https://user-images.githubusercontent.com/3475654/71587206-15529100-2b1d-11ea-92e5-54f539ef4e84.png)
 
 ## Mutants
 This modules are the data generation modules, they contain the primitives and blocks that forms a request.
