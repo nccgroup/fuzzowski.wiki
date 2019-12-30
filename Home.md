@@ -1,3 +1,3 @@
 ## Arguments Mindmap
-![image](https://user-images.githubusercontent.com/3475654/71556765-b584b900-2a3c-11ea-8f7c-28e796a01eb5.png)
+![Fuzzowski Arguments Mindmap](https://user-images.githubusercontent.com/3475654/71586435-7fb60200-2b1a-11ea-8190-bd8468661478.png)
 
