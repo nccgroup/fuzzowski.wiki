@@ -52,3 +52,6 @@ For an extremely simple fuzzer as the one in the example above, and even easier 
 
 ![image](https://user-images.githubusercontent.com/3475654/71542383-3624b600-2966-11ea-98b2-d42a8d795e73.png)
 
+As another example of a very simple fuzzer, we can see a video below of a very simple fuzzer that will fuzz the HTTP method and path of an HTTP Request:
+
+[![asciicast](https://asciinema.org/a/290836.svg)](https://asciinema.org/a/290836)
